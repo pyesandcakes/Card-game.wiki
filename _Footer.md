@@ -1,0 +1,1 @@
+Goal of the game is that you the player get first to 10 points. To get a point when dealing you need to have a higher worth card then the computer.
